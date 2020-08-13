@@ -1,15 +1,15 @@
 ### Marine raw data parser
 
-### Purpose
+## Purpose
 For the benefit of all.
 Parse all the marine observation EQs raw data with pure javascript.
 
-### Multibeam
+## Multibeam
 * Kongsberg EM series 'ALL' files
 * [![Multibeam](https://img.youtube.com/vi/cvNJUCD_6Bo/0.jpg)](https://www.youtube.com/watch?v=cvNJUCD_6Bo)
 * [Multibeam Live demo](http://kiost.net/standalone_parser/emfile.html)
 
-### CTD
+## CTD
 * Seabird SeaSave 'XMLCON, HEX, HDR, BL' files
 * [![CTD](https://img.youtube.com/vi/gfXEOtExLI0/0.jpg)](https://www.youtube.com/watch?v=gfXEOtExLI0)
 * [CTD Live demo](http://kiost.net/standalone_parser/ctd.html)
