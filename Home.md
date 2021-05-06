@@ -13,4 +13,4 @@ Parse all the marine observation EQs raw data with pure javascript.
 ## CTD
 * Seabird SeaSave 'XMLCON, HEX, HDR, BL' files
 * [![CTD](https://img.youtube.com/vi/gfXEOtExLI0/0.jpg)](https://www.youtube.com/watch?v=gfXEOtExLI0)
-* [CTD Live demo](http://dm1489986934346.fun25.co.kr/standalone_parser/ctd.html)
+* [CTD Live demo](http://dm1489986934346.fun25.co.kr/marineparser/ctd.html)
